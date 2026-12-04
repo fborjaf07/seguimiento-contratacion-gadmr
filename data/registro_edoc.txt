@@ -55,7 +55,7 @@ Login OK
   [48/79] #1251106 14 movimientos | Cerrado
   [49/79] #1251248 25 movimientos | Nuevo
   [50/79] #1252639 10 movimientos | Cerrado
-  [51/79] #1252961 20 movimientos | Nuevo
+  [51/79] #1252961 24 movimientos | Nuevo
   [52/79] #1253665 11 movimientos | Nuevo
   [53/79] #1253938 25 movimientos | Nuevo
   [54/79] #1254109 16 movimientos | Cerrado
@@ -79,9 +79,9 @@ Login OK
   [72/79] #1282097 25 movimientos | Nuevo
   [73/79] #1282121 25 movimientos | Nuevo
   [74/79] #1284563 18 movimientos | Nuevo
-  [75/79] #1288931 14 movimientos | Nuevo
-  [76/79] #1291862 2 movimientos | Nuevo
+  [75/79] #1288931 19 movimientos | Nuevo
+  [76/79] #1291862 3 movimientos | Nuevo
   [77/79] #1291869 5 movimientos | Nuevo
   [78/79] #1292636 3 movimientos | Nuevo
   [79/79] #1294340 3 movimientos | Nuevo
-[OK] data/edoc.json: 79 solicitudes, corte 2026-12-04 06:52
+[OK] data/edoc.json: 79 solicitudes, corte 2026-12-04 16:26
