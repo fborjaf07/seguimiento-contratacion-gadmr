@@ -226,7 +226,7 @@
  },
  "1291862": {
   "objeto": "ADQUISICIÓN DE EQUIPOS, HERRAMIENTAS Y ACCESORIOS PARA EL FORTALECIMIENTO OPERATIVO DE LA DIRECCIÓN DE GESTIÓN DE OBRAS PÚBLICAS Y PARROQUIAS RURALES",
-  "etapa": "Con observaciones",
+  "etapa": "Certificación presupuestaria",
   "sercop": ""
  },
  "1291869": {
@@ -248,5 +248,10 @@
   "objeto": "ADQUISICION DE MAQUINARIA PARA EL CANTON RIOBAMBA",
   "etapa": "Publicado en SERCOP",
   "sercop": "SIE-GADMR-2026-012 · Suspendido"
+ },
+ "1298796": {
+  "objeto": "ADQUISICION DE MATERIALES ELECTRICOS Y DE FERRETERIA PARA VARIAS OBRAS DEL CANTON RIOBAMBA",
+  "etapa": "En revisión",
+  "sercop": ""
  }
 }
