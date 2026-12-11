@@ -78,12 +78,12 @@ Login OK
   [71/81] #1282090 25 movimientos | Nuevo
   [72/81] #1282097 25 movimientos | Nuevo
   [73/81] #1282121 25 movimientos | Nuevo
-  [74/81] #1284563 19 movimientos | Nuevo
-  [75/81] #1288931 24 movimientos | Nuevo
-  [76/81] #1291862 9 movimientos | Nuevo
+  [74/81] #1284563 23 movimientos | Nuevo
+  [75/81] #1288931 25 movimientos | Nuevo
+  [76/81] #1291862 10 movimientos | Nuevo
   [77/81] #1291869 6 movimientos | Nuevo
   [78/81] #1292636 10 movimientos | Nuevo
-  [79/81] #1294340 7 movimientos | Nuevo
-  [80/81] #1297128 2 movimientos | Nuevo
-  [81/81] #1298796 1 movimientos | Nuevo
-[OK] data/edoc.json: 81 solicitudes, corte 2026-12-10 06:51
+  [79/81] #1294340 12 movimientos | Nuevo
+  [80/81] #1297128 4 movimientos | Nuevo
+  [81/81] #1298796 2 movimientos | Nuevo
+[OK] data/edoc.json: 81 solicitudes, corte 2026-12-11 01:30
