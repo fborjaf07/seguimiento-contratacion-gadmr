@@ -86,4 +86,4 @@ Login OK
   [79/81] #1294340 12 movimientos | Nuevo
   [80/81] #1297128 4 movimientos | Nuevo
   [81/81] #1298796 2 movimientos | Nuevo
-[OK] data/edoc.json: 81 solicitudes, corte 2026-12-11 04:30
+[OK] data/edoc.json: 81 solicitudes, corte 2026-12-11 07:35
