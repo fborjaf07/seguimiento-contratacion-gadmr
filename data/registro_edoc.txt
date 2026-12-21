@@ -81,11 +81,11 @@ Login OK
   [74/83] #1284563 25 movimientos | Nuevo
   [75/83] #1288931 25 movimientos | Nuevo
   [76/83] #1291862 10 movimientos | Nuevo
-  [77/83] #1291869 18 movimientos | Nuevo
+  [77/83] #1291869 21 movimientos | Nuevo
   [78/83] #1292636 15 movimientos | Nuevo
   [79/83] #1294340 19 movimientos | Nuevo
   [80/83] #1297128 25 movimientos | Nuevo
-  [81/83] #1298796 14 movimientos | Nuevo
+  [81/83] #1298796 20 movimientos | Nuevo
   [82/83] #1303772 1 movimientos | Nuevo
   [83/83] #1304660 1 movimientos | Nuevo
-[OK] data/edoc.json: 83 solicitudes, corte 2026-12-20 21:55
+[OK] data/edoc.json: 83 solicitudes, corte 2026-12-21 16:37
