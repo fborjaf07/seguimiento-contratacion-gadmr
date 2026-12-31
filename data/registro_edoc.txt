@@ -1,9 +1,9 @@
 Login CAS...
 Login OK
-  búsqueda 'APROBACIÓN': 101 filas
+  búsqueda 'APROBACIÓN': 103 filas
   búsqueda 'APROBACION': 6 filas
-  búsqueda 'Aprobación': 101 filas
-  búsqueda 'aprobación': 101 filas
+  búsqueda 'Aprobación': 103 filas
+  búsqueda 'aprobación': 103 filas
 84 solicitudes de revisión y aprobación
   [1/84] #1070852 25 movimientos | Nuevo
   [2/84] #1125470 25 movimientos | Nuevo
@@ -89,4 +89,4 @@ Login OK
   [82/84] #1303772 11 movimientos | Nuevo
   [83/84] #1304660 17 movimientos | Nuevo
   [84/84] #1312874 2 movimientos | Nuevo
-[OK] data/edoc.json: 84 solicitudes, corte 2026-12-30 19:13
+[OK] data/edoc.json: 84 solicitudes, corte 2026-12-30 23:05
