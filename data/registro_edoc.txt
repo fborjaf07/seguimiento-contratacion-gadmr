@@ -1,92 +1,80 @@
 Login CAS...
 Login OK
-  búsqueda 'APROBACIÓN': 103 filas
+  búsqueda 'APROBACIÓN': 106 filas
   búsqueda 'APROBACION': 6 filas
-  búsqueda 'Aprobación': 103 filas
-  búsqueda 'aprobación': 103 filas
-84 solicitudes de revisión y aprobación
-  [1/84] #1070852 25 movimientos | Nuevo
-  [2/84] #1125470 25 movimientos | Nuevo
-  [3/84] #1127977 25 movimientos | Nuevo
-  [4/84] #1164006 25 movimientos | Nuevo
-  [5/84] #1171333 25 movimientos | Cerrado
-  [6/84] #1178870 25 movimientos | Nuevo
-  [7/84] #1186533 25 movimientos | Nuevo
-  [8/84] #1188517 25 movimientos | Nuevo
-  [9/84] #1195014 25 movimientos | Nuevo
-  [10/84] #1197175 14 movimientos | Nuevo
-  [11/84] #1200796 25 movimientos | Nuevo
-  [12/84] #1203587 25 movimientos | Nuevo
-  [13/84] #1204828 25 movimientos | Nuevo
-  [14/84] #1205117 25 movimientos | Nuevo
-  [15/84] #1207400 25 movimientos | Nuevo
-  [16/84] #1210907 25 movimientos | Nuevo
-  [17/84] #1210927 10 movimientos | Nuevo
-  [18/84] #1212103 25 movimientos | Nuevo
-  [19/84] #1214338 13 movimientos | Nuevo
-  [20/84] #1216889 25 movimientos | Nuevo
-  [21/84] #1219432 25 movimientos | Nuevo
-  [22/84] #1222560 25 movimientos | Nuevo
-  [23/84] #1223136 25 movimientos | Nuevo
-  [24/84] #1223156 25 movimientos | Nuevo
-  [25/84] #1225915 10 movimientos | Nuevo
-  [26/84] #1225921 9 movimientos | Nuevo
-  [27/84] #1227945 8 movimientos | Nuevo
-  [28/84] #1234063 10 movimientos | Nuevo
-  [29/84] #1235305 25 movimientos | Nuevo
-  [30/84] #1236267 25 movimientos | Nuevo
-  [31/84] #1236281 25 movimientos | Nuevo
-  [32/84] #1237444 25 movimientos | Nuevo
-  [33/84] #1237459 25 movimientos | Nuevo
-  [34/84] #1237987 25 movimientos | Nuevo
-  [35/84] #1238009 25 movimientos | Nuevo
-  [36/84] #1238037 25 movimientos | Nuevo
-  [37/84] #1239399 24 movimientos | Nuevo
-  [38/84] #1239927 25 movimientos | Nuevo
-  [39/84] #1239939 25 movimientos | Nuevo
-  [40/84] #1240170 9 movimientos | Cerrado
-  [41/84] #1240237 10 movimientos | Nuevo
-  [42/84] #1240272 25 movimientos | Nuevo
-  [43/84] #1240391 25 movimientos | Nuevo
-  [44/84] #1240406 25 movimientos | Nuevo
-  [45/84] #1243482 25 movimientos | Cerrado
-  [46/84] #1244024 25 movimientos | Cerrado
-  [47/84] #1250828 25 movimientos | Nuevo
-  [48/84] #1251106 14 movimientos | Cerrado
-  [49/84] #1251248 25 movimientos | Nuevo
-  [50/84] #1252639 10 movimientos | Cerrado
-  [51/84] #1252961 25 movimientos | Nuevo
-  [52/84] #1253665 11 movimientos | Nuevo
-  [53/84] #1253938 25 movimientos | Nuevo
-  [54/84] #1254109 16 movimientos | Cerrado
-  [55/84] #1254708 25 movimientos | Nuevo
-  [56/84] #1256527 18 movimientos | Nuevo
-  [57/84] #1262836 25 movimientos | Nuevo
-  [58/84] #1264834 11 movimientos | Nuevo
-  [59/84] #1265806 9 movimientos | Nuevo
-  [60/84] #1278893 8 movimientos | Nuevo
-  [61/84] #1278898 9 movimientos | Nuevo
-  [62/84] #1278910 8 movimientos | Nuevo
-  [63/84] #1278929 8 movimientos | Cerrado
-  [64/84] #1278938 8 movimientos | Nuevo
-  [65/84] #1278944 11 movimientos | Cerrado
-  [66/84] #1278954 8 movimientos | Nuevo
-  [67/84] #1278964 8 movimientos | Nuevo
-  [68/84] #1282042 25 movimientos | Nuevo
-  [69/84] #1282068 25 movimientos | Nuevo
-  [70/84] #1282084 25 movimientos | Nuevo
-  [71/84] #1282090 25 movimientos | Nuevo
-  [72/84] #1282097 25 movimientos | Nuevo
-  [73/84] #1282121 25 movimientos | Nuevo
-  [74/84] #1284563 25 movimientos | Nuevo
-  [75/84] #1288931 25 movimientos | Nuevo
-  [76/84] #1291862 10 movimientos | Nuevo
-  [77/84] #1291869 25 movimientos | Nuevo
-  [78/84] #1292636 16 movimientos | Nuevo
-  [79/84] #1294340 25 movimientos | Nuevo
-  [80/84] #1297128 25 movimientos | Nuevo
-  [81/84] #1298796 25 movimientos | Nuevo
-  [82/84] #1303772 11 movimientos | Nuevo
-  [83/84] #1304660 17 movimientos | Nuevo
-  [84/84] #1312874 2 movimientos | Nuevo
-[OK] data/edoc.json: 84 solicitudes, corte 2026-12-30 23:05
+  búsqueda 'Aprobación': 106 filas
+  búsqueda 'aprobación': 106 filas
+87 solicitudes de revisión y aprobación
+  [1/87] #1070852 25 movimientos | Nuevo
+  [2/87] #1125470 25 movimientos | Nuevo
+  [3/87] #1127977 25 movimientos | Nuevo
+  [4/87] #1164006 25 movimientos | Nuevo
+  [5/87] #1171333 25 movimientos | Cerrado
+  [6/87] #1178870 25 movimientos | Nuevo
+  [7/87] #1186533 25 movimientos | Nuevo
+  [8/87] #1188517 25 movimientos | Nuevo
+  [9/87] #1195014 25 movimientos | Nuevo
+  [10/87] #1197175 14 movimientos | Nuevo
+  [11/87] #1200796 25 movimientos | Nuevo
+  [12/87] #1203587 25 movimientos | Nuevo
+  [13/87] #1204828 25 movimientos | Nuevo
+  [14/87] #1205117 25 movimientos | Nuevo
+  [15/87] #1207400 25 movimientos | Nuevo
+  [16/87] #1210907 25 movimientos | Nuevo
+  [17/87] #1210927 10 movimientos | Nuevo
+  [18/87] #1212103 25 movimientos | Nuevo
+  [19/87] #1214338 13 movimientos | Nuevo
+  [20/87] #1216889 25 movimientos | Nuevo
+  [21/87] #1219432 25 movimientos | Nuevo
+  [22/87] #1222560 25 movimientos | Nuevo
+  [23/87] #1223136 25 movimientos | Nuevo
+  [24/87] #1223156 25 movimientos | Nuevo
+  [25/87] #1225915 10 movimientos | Nuevo
+  [26/87] #1225921 9 movimientos | Nuevo
+  [27/87] #1227945 8 movimientos | Nuevo
+  [28/87] #1234063 10 movimientos | Nuevo
+  [29/87] #1235305 25 movimientos | Nuevo
+  [30/87] #1236267 25 movimientos | Nuevo
+  [31/87] #1236281 25 movimientos | Nuevo
+  [32/87] #1237444 25 movimientos | Nuevo
+  [33/87] #1237459 25 movimientos | Nuevo
+  [34/87] #1237987 25 movimientos | Nuevo
+  [35/87] #1238009 25 movimientos | Nuevo
+  [36/87] #1238037 25 movimientos | Nuevo
+  [37/87] #1239399 24 movimientos | Nuevo
+  [38/87] #1239927 25 movimientos | Nuevo
+  [39/87] #1239939 25 movimientos | Nuevo
+  [40/87] #1240170 9 movimientos | Cerrado
+  [41/87] #1240237 10 movimientos | Nuevo
+  [42/87] #1240272 25 movimientos | Nuevo
+  [43/87] #1240391 25 movimientos | Nuevo
+Traceback (most recent call last):
+  File "/home/runner/work/seguimiento-contratacion-gadmr/seguimiento-contratacion-gadmr/scripts/extraer_edoc.py", line 149, in <module>
+    asyncio.run(main())
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/runner/work/seguimiento-contratacion-gadmr/seguimiento-contratacion-gadmr/scripts/extraer_edoc.py", line 118, in main
+    await page.goto(f"{BASE_URL}/issues/{num}", timeout=60000, wait_until="domcontentloaded")
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/async_api/_generated.py", line 8810, in goto
+    await self._impl_obj.goto(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/_page.py", line 524, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/_frame.py", line 145, in goto
+    await self._channel.send("goto", locals_to_params(locals()))
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/_connection.py", line 59, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/_connection.py", line 514, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+navigating to "https://egobedoc.gadmriobamba.gob.ec:8081/issues/1240406", waiting until "domcontentloaded"
+
