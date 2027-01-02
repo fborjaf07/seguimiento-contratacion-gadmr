@@ -1,2 +1,95 @@
 Login CAS...
-Login fallido (URL chrome-error://chromewebdata/). Revise EDOC_USUARIO / EDOC_CONTRASENA. Página: 
+Login OK
+  búsqueda 'APROBACIÓN': 106 filas
+  búsqueda 'APROBACION': 6 filas
+  búsqueda 'Aprobación': 106 filas
+  búsqueda 'aprobación': 106 filas
+87 solicitudes de revisión y aprobación
+  [1/87] #1070852 25 movimientos | Nuevo
+  [2/87] #1125470 25 movimientos | Nuevo
+  [3/87] #1127977 25 movimientos | Nuevo
+  [4/87] #1164006 25 movimientos | Nuevo
+  [5/87] #1171333 25 movimientos | Cerrado
+  [6/87] #1178870 25 movimientos | Nuevo
+  [7/87] #1186533 25 movimientos | Nuevo
+  [8/87] #1188517 25 movimientos | Nuevo
+  [9/87] #1195014 25 movimientos | Nuevo
+  [10/87] #1197175 14 movimientos | Nuevo
+  [11/87] #1200796 25 movimientos | Nuevo
+  [12/87] #1203587 25 movimientos | Nuevo
+  [13/87] #1204828 25 movimientos | Nuevo
+  [14/87] #1205117 25 movimientos | Nuevo
+  [15/87] #1207400 25 movimientos | Nuevo
+  [16/87] #1210907 25 movimientos | Nuevo
+  [17/87] #1210927 10 movimientos | Nuevo
+  [18/87] #1212103 25 movimientos | Nuevo
+  [19/87] #1214338 13 movimientos | Nuevo
+  [20/87] #1216889 25 movimientos | Nuevo
+  [21/87] #1219432 25 movimientos | Nuevo
+  [22/87] #1222560 25 movimientos | Nuevo
+  [23/87] #1223136 25 movimientos | Nuevo
+  [24/87] #1223156 25 movimientos | Nuevo
+  [25/87] #1225915 10 movimientos | Nuevo
+  [26/87] #1225921 9 movimientos | Nuevo
+  [27/87] #1227945 8 movimientos | Nuevo
+  [28/87] #1234063 10 movimientos | Nuevo
+  [29/87] #1235305 25 movimientos | Nuevo
+  [30/87] #1236267 25 movimientos | Nuevo
+  [31/87] #1236281 25 movimientos | Nuevo
+  [32/87] #1237444 25 movimientos | Nuevo
+  [33/87] #1237459 25 movimientos | Nuevo
+  [34/87] #1237987 25 movimientos | Nuevo
+  [35/87] #1238009 25 movimientos | Nuevo
+  [36/87] #1238037 25 movimientos | Nuevo
+  [37/87] #1239399 24 movimientos | Nuevo
+  [38/87] #1239927 25 movimientos | Nuevo
+  [39/87] #1239939 25 movimientos | Nuevo
+  [40/87] #1240170 9 movimientos | Cerrado
+  [41/87] #1240237 10 movimientos | Nuevo
+  [42/87] #1240272 25 movimientos | Nuevo
+  [43/87] #1240391 25 movimientos | Nuevo
+  [44/87] #1240406 25 movimientos | Nuevo
+  [45/87] #1243482 25 movimientos | Cerrado
+  [46/87] #1244024 25 movimientos | Cerrado
+  [47/87] #1250828 25 movimientos | Nuevo
+  [48/87] #1251106 14 movimientos | Cerrado
+  [49/87] #1251248 25 movimientos | Nuevo
+  [50/87] #1252639 10 movimientos | Cerrado
+  [51/87] #1252961 25 movimientos | Nuevo
+  [52/87] #1253665 11 movimientos | Nuevo
+  [53/87] #1253938 25 movimientos | Nuevo
+  [54/87] #1254109 16 movimientos | Cerrado
+  [55/87] #1254708 25 movimientos | Nuevo
+  [56/87] #1256527 18 movimientos | Nuevo
+  [57/87] #1262836 25 movimientos | Nuevo
+  [58/87] #1264834 11 movimientos | Nuevo
+  [59/87] #1265806 9 movimientos | Nuevo
+  [60/87] #1278893 8 movimientos | Nuevo
+  [61/87] #1278898 9 movimientos | Nuevo
+  [62/87] #1278910 8 movimientos | Nuevo
+  [63/87] #1278929 8 movimientos | Cerrado
+  [64/87] #1278938 8 movimientos | Nuevo
+  [65/87] #1278944 11 movimientos | Cerrado
+  [66/87] #1278954 8 movimientos | Nuevo
+  [67/87] #1278964 8 movimientos | Nuevo
+  [68/87] #1282042 25 movimientos | Nuevo
+  [69/87] #1282068 25 movimientos | Nuevo
+  [70/87] #1282084 25 movimientos | Nuevo
+  [71/87] #1282090 25 movimientos | Nuevo
+  [72/87] #1282097 25 movimientos | Nuevo
+  [73/87] #1282121 25 movimientos | Nuevo
+  [74/87] #1284563 25 movimientos | Nuevo
+  [75/87] #1288931 25 movimientos | Nuevo
+  [76/87] #1291862 10 movimientos | Nuevo
+  [77/87] #1291869 25 movimientos | Nuevo
+  [78/87] #1292636 16 movimientos | Nuevo
+  [79/87] #1294340 25 movimientos | Nuevo
+  [80/87] #1297128 25 movimientos | Nuevo
+  [81/87] #1298796 25 movimientos | Nuevo
+  [82/87] #1303772 15 movimientos | Nuevo
+  [83/87] #1304660 20 movimientos | Nuevo
+  [84/87] #1312874 2 movimientos | Nuevo
+  [85/87] #1313692 7 movimientos | Nuevo
+  [86/87] #1313696 4 movimientos | Nuevo
+  [87/87] #1313741 4 movimientos | Nuevo
+[OK] data/edoc.json: 87 solicitudes, corte 2027-01-01 19:22
